@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>FORM TO APPLY FOR CR </h1>
+    <label for="username"> Enter Your Name</label>
+    <form action="post">
+        <div> <input type="text" id="username" name="username" placeholder="Enter Your Name">
+        </div>
+
+        <div>
+            <h5> Choose Your Gender </h5>
+            <label for="Male"> Male </label>
+            <input type="radio" id="Male" name="gender" value="Male">
+            <label for="Female">Female </label>
+            <input type="radio" id="Female" name="gender" value="Female">
+        </div>
+        <br>
+        <div>
+            <label for="CR">Why Do You Want To Be A CR </label>
+        </div>
+        <div> <textarea name="Why Do You Want To Be A CR?" id="CR" rows="5" cols="50" required>
+
+            </textarea>
+        </div>
+    </form>
+</body>
+
+</html>
